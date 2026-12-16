@@ -88,7 +88,8 @@
                         <span class="badge badge-info" th:if="${!item.ownArticle and item.reviewingByMe}">Bạn đang duyệt</span>
                         <span class="badge badge-warning" th:if="${!item.ownArticle and item.reviewingBy != null and !item.reviewingByMe}"
                               th:text="${item.reviewingBy} + ' đang duyệt'"></span>
-                        <span class="badge badge-success" th:if="${!item.ownArticle and item.reviewingBy == null}">Chưa ai mở</span>
+                        <span class="badge badge-success" th:if="${!item.ownArticle and item.reviewingBy
+                             == null}">Chưa ai mở</span>
                     </td>
                     <td>
                         <a class="btn btn-sm" th:href="@{/secretary/final-reviews/{id}(id=${item.articleId})}"
